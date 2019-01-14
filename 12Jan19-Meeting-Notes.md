@@ -7,6 +7,7 @@ What we talked about:
 -Get plans in place, mainly set goal for next week.
 
 Issues we ran into:
+
 -None today!!
 
 
