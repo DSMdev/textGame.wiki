@@ -3,6 +3,7 @@ Dev. Conference Call 01/12/18 (Week 1):
 What we talked about:
 
 -Write out plan for the program (workflow).
+
 -Get plans in place, mainly set goal for next week.
 
 Issues we ran into:
